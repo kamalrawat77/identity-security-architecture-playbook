@@ -3,8 +3,8 @@
 
 **Portfolio status:** Synthetic reference architecture — not a description of a real client or production environment  
 **Version:** 1.0  
-**Date:** 24 November 2026  
-**Author:** [Your name]  
+**Date:** 24 November 2024  
+**Author:** [Kamal Singh Rawat]  
 **Purpose:** Demonstrate end-to-end IAM / IGA architecture thinking, design decisions, security controls, migration planning, and operational readiness.
 
 > **Important portfolio note:** All company names, people, application names, volumes, SLAs, and design details in this case study are fictional. Replace or adapt them only with information you are authorized to disclose. Do not copy client configurations, code, diagrams, or confidential operational details.
